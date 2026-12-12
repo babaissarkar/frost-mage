@@ -77,13 +77,14 @@
         {MERMAID_STAFF_FLARE 16 -12}
 
         [frame image={AQUA-INITIATE+FEMALE-ATTACK-MAGIC1}:100 /]
-        [frame image={AQUA-INITIATE+FEMALE-ATTACK-MAGIC2}:700 /]
+        [frame sound=water-blast.wav image={AQUA-INITIATE+FEMALE-ATTACK-MAGIC2}:700 /]
         [frame image={AQUA-INITIATE+FEMALE-ATTACK-MAGIC1}:200 /]
     [/attack_anim]
     [attack_anim filter_attack.name=quarterstaff]
         [frame image={AQUA-INITIATE+FEMALE}:50 /]
         [frame image={AQUA-INITIATE+FEMALE-ATTACK-STAFF1}:100 /]
         [frame image={AQUA-INITIATE+FEMALE-ATTACK-STAFF2}:200 /]
+        {SOUND:HIT_AND_MISS staff.ogg staff-miss.ogg -125}
         [frame image={AQUA-INITIATE+FEMALE-ATTACK-MAGIC1}:50 /]
         [frame image={AQUA-INITIATE+FEMALE}:50 /]
     [/attack_anim]
